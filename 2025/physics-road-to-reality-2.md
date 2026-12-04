@@ -179,7 +179,7 @@ date: 2024-11-03
     来表示, 而位置态则由平面波
     $$ e^{-i \mathbf{p} \cdot \mathbf{X} / \hbar} $$
     来表示. 根据位置本征态
-    $$ e^{-i \mathbf{p} \dcot \mathbf{X} / \hbar $$
+    $$ e^{-i \mathbf{p} \dcot \mathbf{X} / \hbar} $$
     表示的动量 "波函数" 由几乎等同的 (逆) 傅里叶变换给出.
 
 ```

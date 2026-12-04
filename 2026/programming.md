@@ -18,6 +18,29 @@ date: 2026-02-25
   - [Linebender](https://github.com/linebender)
   - [krilla](https://github.com/LaurenzV/krilla)
 
+#### Ghostty to Rex
+
+- [Ghostty](https://ghostty.org)
+  迁移到了
+  [Rex](https://www.superlogical.com/rex)
+  - [Ghostty](https://github.com/ghostty-org/ghostty),
+    Bye~
+
+#### Laravel Go vs Rust
+
+- [Laravel](https://laravel.com)
+  - [Rust](https://github.com/laravel/rust)
+  - [Go](https://github.com/laravel/go)
+
+> 看看同一个 Org 下, Rust 和 Go 各自的流行度吧~
+
+#### AI 威胁到了密码学安全
+
+- 2026 年 11 月开始, AI
+  已经展示了破坏密码学安全的能力以及巨大的潜力.
+  - 原本为量子计算准备的密码学方案,
+    想不到要率先用来应对 AI 威胁.
+
 #### Go 1.27 Generic Methods
 
 - 自己的一个案例, Nebula 数据库的 Query 执行和结果映射.
