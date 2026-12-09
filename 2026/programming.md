@@ -20,7 +20,8 @@ date: 2026-02-25
 
 #### Ghostty to Rex
 
-- [Ghostty](https://ghostty.org)
+- 2026 年 12 月, 从
+  [Ghostty](https://ghostty.org)
   迁移到了
   [Rex](https://www.superlogical.com/rex)
   - [Ghostty](https://github.com/ghostty-org/ghostty),
@@ -36,7 +37,7 @@ date: 2026-02-25
 
 #### AI 威胁到了密码学安全
 
-- 2026 年 11 月开始, AI
+- 2026 年 12 月开始, AI
   已经展示了破坏密码学安全的能力以及巨大的潜力.
   - 原本为量子计算准备的密码学方案,
     想不到要率先用来应对 AI 威胁.
