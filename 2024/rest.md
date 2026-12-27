@@ -4,6 +4,12 @@ description: 少年不识愁滋味, 爱上层楼, 爱上层楼, 为赋新词强�
 date: 2023-07-17
 ---
 
+## 2026 and before
+
+- [雪中悍刀行](https://movie.douban.com/subject/35170007/)
+
+- [大侦探波洛 第四季](https://movie.douban.com/subject/24522855/)
+
 - [神探之痕迹](https://movie.douban.com/subject/37247814/)
   - 王卫国
 
